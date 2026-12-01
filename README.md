@@ -83,8 +83,8 @@ A few projects and areas of work from my development journey.
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="./assets/github-stats.svg" alt="GitHub Stats" />
-  <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
+  <img height="165" src="https://raw.githubusercontent.com/fiqrikm18/fiqrikm18/main/assets/github-stats.svg?v=46767838332" alt="GitHub Stats" />
+  <img height="165" src="https://raw.githubusercontent.com/fiqrikm18/fiqrikm18/main/assets/top-langs.svg?v=46767838332" alt="Top Languages" />
 </p>
 
 <p align="center">
