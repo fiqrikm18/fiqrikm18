@@ -83,8 +83,8 @@ A few projects and areas of work from my development journey.
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fiqrikm18&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fiqrikm18&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img height="165" src="./assets/github-stats.svg" alt="GitHub Stats" />
+  <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
