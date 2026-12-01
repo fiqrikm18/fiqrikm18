@@ -1,4 +1,5 @@
 import { mkdir, writeFile } from "node:fs/promises";
+import { Resvg } from "@resvg/resvg-js";
 
 const username = "fiqrikm18";
 const token = process.env.GITHUB_TOKEN;
@@ -49,9 +50,12 @@ const statsSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="16
 </svg>`;
 
 const top = ranked.slice(0, 8);
+let cursorX = 24;
 const bars = top.map(([name, bytes], index) => {
   const width = totalBytes ? (bytes / totalBytes) * 447 : 0;
-  return `<rect x="${24 + top.slice(0, index).reduce((sum, [, value]) => sum + (value / (totalBytes || 1)) * 447, 0)}" y="55" width="${Math.max(width, 0)}" height="9" fill="${palette[index % palette.length]}"/>`;
+  const rect = `<rect x="${cursorX}" y="55" width="${Math.max(width, 0)}" height="9" fill="${palette[index % palette.length]}"/>`;
+  cursorX += width;
+  return rect;
 }).join("");
 const legend = top.map(([name, bytes], index) => {
   const col = index % 2;
@@ -69,6 +73,9 @@ const languagesSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="495" height
 </svg>`;
 
 await mkdir("assets", { recursive: true });
-await writeFile("assets/github-stats.svg", statsSvg + "\n");
-await writeFile("assets/top-langs.svg", languagesSvg + "\n");
-console.log(`Generated stats for ${username}: ${ownedRepos.length} repositories, ${ranked.length} languages.`);
+for (const [name, svg] of [["github-stats", statsSvg], ["top-langs", languagesSvg]]) {
+  await writeFile(`assets/${name}.svg`, svg + "\n");
+  const png = new Resvg(svg, { fitTo: { mode: "original" } }).render().asPng();
+  await writeFile(`assets/${name}.png`, png);
+}
+console.log(`Generated SVG and PNG stats for ${username}: ${ownedRepos.length} repositories, ${ranked.length} languages.`);
