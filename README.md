@@ -55,6 +55,29 @@ I enjoy exploring system architecture, performance optimization, distributed sys
 
 ---
 
+### 🚀 Featured Projects
+
+A few projects and areas of work from my development journey.
+
+| Project | Description | Technology |
+|---|---|---|
+| [EcommerceProductService](https://github.com/fiqrikm18/EcommerceProductService) | E-commerce product service | Backend |
+| [Minimum-Unix-Shell](https://github.com/fiqrikm18/Minimum-Unix-Shell) | Unix shell implementation | Systems Programming |
+| [brief_management](https://github.com/fiqrikm18/brief_management) | Client brief management application | Fullstack |
+| [MSKL-Blog_API](https://github.com/fiqrikm18/MSKL-Blog_API) | Blog REST API | Backend |
+| [ExpenseTracker](https://github.com/fiqrikm18/ExpenseTracker) | Expense tracking application | Application Development |
+| [QTrade](https://github.com/fiqrikm18/QTrade) | Trading-related application | Software Development |
+
+**Other domains I've worked on:**
+- Warehouse Management Systems (WMS)
+- Point of Sale (POS) Systems
+- Logistics and Delivery Management
+- Enterprise Resource Management
+- Social Media Integrations
+- Internal Business Applications
+
+---
+
 ### 📊 GitHub Statistics
 
 <p align="center">
