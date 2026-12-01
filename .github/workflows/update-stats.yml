@@ -1,6 +1,8 @@
 name: Update GitHub profile stats
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "17 3 * * 1"
   workflow_dispatch:
