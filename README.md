@@ -59,6 +59,7 @@ I enjoy exploring system architecture, performance optimization, distributed sys
 
 A few projects and areas of work from my development journey.
 
+<!--
 | Project | Description | Technology |
 |---|---|---|
 | [EcommerceProductService](https://github.com/fiqrikm18/EcommerceProductService) | E-commerce product service | Backend |
@@ -67,6 +68,7 @@ A few projects and areas of work from my development journey.
 | [MSKL-Blog_API](https://github.com/fiqrikm18/MSKL-Blog_API) | Blog REST API | Backend |
 | [ExpenseTracker](https://github.com/fiqrikm18/ExpenseTracker) | Expense tracking application | Application Development |
 | [QTrade](https://github.com/fiqrikm18/QTrade) | Trading-related application | Software Development |
+-->
 
 **Other domains I've worked on:**
 - Warehouse Management Systems (WMS)
